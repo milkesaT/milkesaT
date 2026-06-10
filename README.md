@@ -13,6 +13,8 @@ I’m also continuously improving my skills in Data Structures, Algorithms, and 
 
 ⚙️ Learning Embedded Systems fundamentals
 
+🤖 Exploring Artificial Intelligence (AI) fundamentals and applications
+
 📡 Studying Communication Systems basics
 
 🔍 Solving coding and problem-solving challenges
@@ -20,7 +22,7 @@ I’m also continuously improving my skills in Data Structures, Algorithms, and 
 🚀 Long-Term Vision
 
 
-My goal is to become a strong engineer who can build efficient and impactful systems by combining software and hardware knowledge.
+My goal is to become a strong engineer who can build efficient and impactful systems by combining software, AI, and hardware knowledge.
 
 
 I’m focused on:
