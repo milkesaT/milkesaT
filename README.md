@@ -1,6 +1,5 @@
 👋 Hi there, I’m Milkesa Tesema
 
-🚀 Building real-world solutions through software and engineering fundamentals.
 
 I’m an Electronics and Communication Engineering student with a strong interest in software development, embedded systems, communication systems, and algorithms. I enjoy solving problems and building efficient, practical solutions.
 I’m also continuously improving my skills in Data Structures, Algorithms, and Competitive Programming.
