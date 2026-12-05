@@ -18,7 +18,7 @@
 I'm an Electronics and Communication Engineering student focused on Networking, Web Development, and Competitive Programming. I'm passionate about building practical solutions, developing strong problem-solving skills, and exploring technologies that connect systems and people.
 
 * 🧠 Algorithms: strengthening Data Structures & Algorithms through daily practice
-* 🧩 Problem solving: [LeetCode](https://leetcode.com/u/YOUR_LEETCODE_USERNAME/) and [Codeforces](https://codeforces.com/profile/YOUR_CODEFORCES_USERNAME), mostly in Python
+* 🧩 Problem solving: [LeetCode](https://leetcode.com/u/milkesa_tesema/) and [Codeforces](https://codeforces.com/profile/milkesatesema), mostly in Python
 * 💻 Software: clean, efficient programs in Python and C/C++
 * 🌍 Full stack development: building modern web apps, with a frontend in React, Next.js and Tailwind CSS
 * 🌐 Computer networking: learning how data moves between systems, from protocols to network design
