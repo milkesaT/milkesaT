@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated intro -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi%2C+my+name+is+Milkesa+Tesema;I+am+an+Electronics+%26+Communication+Engineering+student;I+build+full+stack+web+apps+with+React+%26+Next.js;I+love+algorithms+and+competitive+programming" alt="Intro animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=36BCF7&center=true&vCenter=true&width=750&lines=Hi%2C+I%27m+Milkesa;Problem+solver+by+mindset%2C+developer+by+passion.;Building%2C+learning%2C+and+exploring+technology;one+step+at+a+time." alt="Intro animation" />
 
 <br><br>
 
