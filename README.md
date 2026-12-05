@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated intro -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi,+my+name+is+Milkesa+Tesema+👋;I'm+an+Electronics+%26+Communication+Engineering+student;I+build+full+stack+web+apps+with+React+%26+Next.js;I+love+algorithms+and+competitive+programming" alt="Intro animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi%2C+my+name+is+Milkesa+Tesema;I+am+an+Electronics+%26+Communication+Engineering+student;I+build+full+stack+web+apps+with+React+%26+Next.js;I+love+algorithms+and+competitive+programming" alt="Intro animation" />
 
 <br><br>
 
@@ -44,7 +44,7 @@ I'm an Electronics and Communication Engineering student focused on Networking, 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/milkesa_tesema/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/milkesatesema)
 
-![LeetCode Stats](https://leetcode-stats-card.vercel.app/api?username=milkesa_tesema&theme=dark)
+![LeetCode Stats](https://leetcard.jacoblin.cool/milkesa_tesema?theme=dark&font=Karma&ext=heatmap)
 
 ---
 
